@@ -1,0 +1,4 @@
+runs/
+results/**/rec_*.npz
+__pycache__/
+scratch/

@@ -1,0 +1,7 @@
+spearman_clean_share=0.9833
+spearman_eat_share=-0.9667
+spearman_eat_ratio=-0.9833
+clf_acc=0.3580
+clf_within1=0.6997
+GATE_clean_share=PASS
+GATE_eat_ratio=PASS

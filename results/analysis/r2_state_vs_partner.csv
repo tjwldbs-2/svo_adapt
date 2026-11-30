@@ -1,0 +1,5 @@
+condition,r2_pollution,r2_pollution_partner
+random,0.178,0.193
+fixed0,0.036,0.039
+fixed45,0.022,0.032
+fixed90,0.246,0.274
